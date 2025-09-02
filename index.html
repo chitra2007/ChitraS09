@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Psychologist Portfolio</title>
+  <style>
+    /* --- Global Styles --- */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #4b79a1;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .services, .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #4b79a1;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+
+    /* Contact Form */
+    form {
+      display: grid;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      width: 100%;
+    }
+
+    button {
+      padding: 10px;
+      border: none;
+      background: #4b79a1;
+      color: #fff;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #35506e;
+    }
+
+    /* Smooth Scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dr. Chitra. S</h1>
+    <p>Licensed Psychologist & Counselor</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a licensed psychologist with 10+ years of experience helping individuals 
+      overcome anxiety, depression, and stress. My goal is to create a safe, 
+      supportive environment for personal growth and healing.
+    </p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Individual Counseling</h3>
+        <p>One-on-one sessions to support mental health and emotional wellbeing.</p>
+      </div>
+      <div class="card">
+        <h3>Couples Therapy</h3>
+        <p>Helping couples improve communication, trust, and understanding.</p>
+      </div>
+      <div class="card">
+        <h3>Stress Management</h3>
+        <p>Techniques and guidance to manage stress and achieve balance in life.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonials">
+      <div class="card">
+        <p>"Dr. Chitra. S truly changed my life. She is kind, understanding, and insightful."</p>
+        <strong>- Client A</strong>
+      </div>
+      <div class="card">
+        <p>"I finally feel like I’m being heard and supported in a safe environment."</p>
+        <strong>- Client B</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage" style="text-align:center; margin-top:10px; color:green;"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Dr. Chitra. S | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Contact Form JS
+    const form = document.getElementById("contactForm");
+    const msg = document.getElementById("formMessage");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      msg.textContent = "Thank you for reaching out! I'll get back to you soon.";
+      form.reset();
+    });
+  </script>
+</body>
+</html>
